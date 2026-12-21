@@ -1,0 +1,23 @@
+﻿services:
+  producer:
+    build:
+      context: .
+      dockerfile: OutboxToInboxServiceBus/Producer/Dockerfile
+    environment:
+      LocalHost: host.docker.internal
+      DOTNET_ENVIRONMENT: Development
+  consumer-a:
+    build:
+      context: .
+      dockerfile: OutboxToInboxServiceBus/ConsumerA/Dockerfile
+    environment:
+      LocalHost: host.docker.internal
+      DOTNET_ENVIRONMENT: Development
+  consumer-b:
+    build:
+      context: .
+      dockerfile: OutboxToInboxServiceBus/ConsumerB/Dockerfile
+    environment:
+      LocalHost: host.docker.internal
+      DOTNET_ENVIRONMENT: Development
+

@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="compose.yaml" />
+  </Folder>
+  <Project Path="OutboxToInboxServiceBus/Producer/Producer.csproj" />
+  <Project Path="OutboxToInboxServiceBus/ConsumerA/ConsumerA.csproj" />
+  <Project Path="OutboxToInboxServiceBus/ConsumerB/ConsumerB.csproj" />
+  <Project Path="OutboxToInboxServiceBus/Producer.Tests/Producer.Tests.csproj" />
+  <Project Path="OutboxToInboxServiceBus/ConsumerA.Tests/ConsumerA.Tests.csproj" />
+  <Project Path="OutboxToInboxServiceBus/ConsumerB.Tests/ConsumerB.Tests.csproj" />
+</Solution>
